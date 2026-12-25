@@ -1,0 +1,14 @@
+# 暂不提交权重与大产物
+weights/*
+!weights/.gitkeep
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.bin
+*.csv
+*.png
+
+__pycache__/
+*.pyc
+.vscode/
