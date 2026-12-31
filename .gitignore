@@ -1,4 +1,7 @@
 #本地代码，不上传GitHub
+*.py
+*.yaml
+*_exp/
 archive/
 dsh-acl-recovery/
 AGENTS.md
